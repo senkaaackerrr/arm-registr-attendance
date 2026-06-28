@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Переименуйте этот файл в connectionStrings.config и укажите реальные
+  параметры подключения к серверу PostgreSQL. Файл connectionStrings.config
+  не включается в репозиторий (добавлен в .gitignore), так как содержит
+  учётные данные для подключения к базе данных.
+-->
+<connectionStrings>
+  <add name="Default"
+       connectionString="Host=localhost;Port=5432;Database=arm_registr_attendance;Username=postgres;Password=ВАШ_ПАРОЛЬ"
+       providerName="Npgsql" />
+</connectionStrings>

@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ivano\\Desktop\\\u041A\u0441\u044E\u0448\u0430 \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\OfficeAttendanceApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8F3B2A4E-6C1D-4A2E-9B7A-1D2E3F4A5B6C}|OfficeAttendanceApp\\OfficeAttendanceApp.csproj|c:\\users\\ivano\\desktop\\\u043A\u0441\u044E\u0448\u0430 \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\officeattendanceapp\\officeattendanceapp\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F3B2A4E-6C1D-4A2E-9B7A-1D2E3F4A5B6C}|OfficeAttendanceApp\\OfficeAttendanceApp.csproj|solutionrelative:officeattendanceapp\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F3B2A4E-6C1D-4A2E-9B7A-1D2E3F4A5B6C}|OfficeAttendanceApp\\OfficeAttendanceApp.csproj|c:\\users\\ivano\\desktop\\\u043A\u0441\u044E\u0448\u0430 \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\officeattendanceapp\\officeattendanceapp\\attendancereportform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F3B2A4E-6C1D-4A2E-9B7A-1D2E3F4A5B6C}|OfficeAttendanceApp\\OfficeAttendanceApp.csproj|solutionrelative:officeattendanceapp\\attendancereportform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F3B2A4E-6C1D-4A2E-9B7A-1D2E3F4A5B6C}|OfficeAttendanceApp\\OfficeAttendanceApp.csproj|c:\\users\\ivano\\desktop\\\u043A\u0441\u044E\u0448\u0430 \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\officeattendanceapp\\officeattendanceapp\\attendancereportform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8F3B2A4E-6C1D-4A2E-9B7A-1D2E3F4A5B6C}|OfficeAttendanceApp\\OfficeAttendanceApp.csproj|solutionrelative:officeattendanceapp\\attendancereportform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F3B2A4E-6C1D-4A2E-9B7A-1D2E3F4A5B6C}|OfficeAttendanceApp\\OfficeAttendanceApp.csproj|c:\\users\\ivano\\desktop\\\u043A\u0441\u044E\u0448\u0430 \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\officeattendanceapp\\officeattendanceapp\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8F3B2A4E-6C1D-4A2E-9B7A-1D2E3F4A5B6C}|OfficeAttendanceApp\\OfficeAttendanceApp.csproj|solutionrelative:officeattendanceapp\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AttendanceReportForm.cs",
+              "DocumentMoniker": "C:\\Users\\ivano\\Desktop\\\u041A\u0441\u044E\u0448\u0430 \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\OfficeAttendanceApp\\OfficeAttendanceApp\\AttendanceReportForm.cs",
+              "RelativeDocumentMoniker": "OfficeAttendanceApp\\AttendanceReportForm.cs",
+              "ToolTip": "C:\\Users\\ivano\\Desktop\\\u041A\u0441\u044E\u0448\u0430 \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\OfficeAttendanceApp\\OfficeAttendanceApp\\AttendanceReportForm.cs",
+              "RelativeToolTip": "OfficeAttendanceApp\\AttendanceReportForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T22:11:37.279Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\ivano\\Desktop\\\u041A\u0441\u044E\u0448\u0430 \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\OfficeAttendanceApp\\OfficeAttendanceApp\\MainForm.cs",
+              "RelativeDocumentMoniker": "OfficeAttendanceApp\\MainForm.cs",
+              "ToolTip": "C:\\Users\\ivano\\Desktop\\\u041A\u0441\u044E\u0448\u0430 \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\OfficeAttendanceApp\\OfficeAttendanceApp\\MainForm.cs",
+              "RelativeToolTip": "OfficeAttendanceApp\\MainForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T22:10:48.827Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AttendanceReportForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\ivano\\Desktop\\\u041A\u0441\u044E\u0448\u0430 \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\OfficeAttendanceApp\\OfficeAttendanceApp\\AttendanceReportForm.cs",
+              "RelativeDocumentMoniker": "OfficeAttendanceApp\\AttendanceReportForm.cs",
+              "ToolTip": "C:\\Users\\ivano\\Desktop\\\u041A\u0441\u044E\u0448\u0430 \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\OfficeAttendanceApp\\OfficeAttendanceApp\\AttendanceReportForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "OfficeAttendanceApp\\AttendanceReportForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T22:08:50.397Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\ivano\\Desktop\\\u041A\u0441\u044E\u0448\u0430 \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\OfficeAttendanceApp\\OfficeAttendanceApp\\MainForm.cs",
+              "RelativeDocumentMoniker": "OfficeAttendanceApp\\MainForm.cs",
+              "ToolTip": "C:\\Users\\ivano\\Desktop\\\u041A\u0441\u044E\u0448\u0430 \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\OfficeAttendanceApp\\OfficeAttendanceApp\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "OfficeAttendanceApp\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T22:09:51.801Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
